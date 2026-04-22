@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Felisha Christy — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Caveat:wght@500;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-f">F</span><span class="logo-c">C</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#profile" class="nav-link" data-section="profile">Profile</a></li>
+      <li><a href="#content" class="nav-link" data-section="content">Content & Edit</a></li>
+      <li><a href="#design" class="nav-link" data-section="design">Design</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HOME / HERO ========== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg-doodle">
+      <svg class="doodle doodle-tl" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 40 Q30 5 60 20 Q90 35 110 10" stroke="#8fa8d8" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M5 50 Q25 15 55 30 Q85 45 105 20" stroke="#e8a0c0" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </svg>
+      <svg class="doodle doodle-br" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 40 Q30 5 60 20 Q90 35 110 10" stroke="#8fa8d8" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M5 50 Q25 15 55 30 Q85 45 105 20" stroke="#e8a0c0" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-sub">Creative</p>
+        <h1 class="hero-title">
+          <span class="title-block pink">P</span><span class="title-block blue">O</span><span class="title-block pink">R</span><span class="title-block blue">T</span><span class="title-block pink">O</span><span class="title-block blue">F</span><span class="title-block pink">O</span><span class="title-block blue">L</span><span class="title-block pink">I</span><span class="title-block blue">O</span>
+        </h1>
+        <p class="hero-by">By: <strong>Felisha Christy</strong></p>
+        <div class="hero-cta-group">
+          <a href="#profile" class="btn btn-primary">Kenali Saya</a>
+          <a href="#content" class="btn btn-outline">Lihat Karya</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-placeholder">
+          <div class="photo-inner">
+            <span class="photo-icon">📷</span>
+            <p>Foto kamu<br/>di sini</p>
+          </div>
+        </div>
+        <div class="hero-blob"></div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== PROFILE ========== -->
+  <section id="profile" class="section profile-section">
+    <div class="section-deco-tag">PROFILE</div>
+    <div class="profile-container">
+      <div class="profile-left">
+        <div class="profile-letters" aria-hidden="true">
+          <span class="pl pl-p pink">P</span>
+          <span class="pl pl-r blue">R</span>
+          <span class="pl pl-o pink">O</span>
+          <span class="pl pl-f blue">F</span>
+          <span class="pl pl-i pink">I</span>
+          <span class="pl pl-l blue">L</span>
+          <span class="pl pl-e pink">E</span>
+        </div>
+        <div class="profile-photo-wrap">
+          <div class="profile-photo-placeholder">
+            <span class="photo-icon">📷</span>
+            <p>Foto Profil</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-right">
+        <div class="profile-name-badge">
+          <div class="badge-clip">📎</div>
+          <div class="badge-text">
+            <strong>Felisha Christy</strong><br/>Tjendrawan
+          </div>
+        </div>
+        <div class="profile-note-card">
+          <p>
+            Hallo, Saya <strong>Felisha Christy Tjendrawan</strong> mahasiswi Prodi Ilmu Komunikasi angkatan 2024. Saya sangat tertarik dengan dunia media.
+          </p>
+          <p>
+            Saya berpengalaman dalam membuat konten-konten dan mengelola visual. Saya individu yang mudah beradaptasi, mampu bekerja sama dalam tim, dan saya siap berkontribusi dengan baik di dalam tim.
+          </p>
+        </div>
+        <div class="profile-icons">
+          <div class="icon-badge">🎵</div>
+          <div class="icon-badge">☀️</div>
+          <div class="icon-badge smiley">😊</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTENT & EDIT ========== -->
+  <section id="content" class="section content-section">
+    <!-- Section Cover -->
+    <div class="folder-cover pink-folder">
+      <div class="folder-tab"></div>
+      <div class="folder-body">
+        <h2 class="folder-title">
+          <span class="fb fb1">P</span><span class="fb fb2">O</span><span class="fb fb3">R</span><span class="fb fb4">T</span><span class="fb fb5">O</span><br/>
+          <span class="fb fb6">F</span><span class="fb fb7">O</span><span class="fb fb8">L</span><span class="fb fb9">I</span><span class="fb fb10">O</span>
+        </h2>
+      </div>
+      <p class="folder-sub">File Of Content &amp; Edit</p>
+      <div class="folder-deco">🎬 ✂️</div>
+    </div>
+
+    <!-- ABN Youtube -->
+    <div class="project-block">
+      <div class="filmstrip-header">
+        <div class="filmstrip-holes"></div>
+        <h3 class="project-title"><span class="abn-blue">ABN'</span> <em>Youtube Content Project</em></h3>
+        <div class="filmstrip-holes"></div>
+      </div>
+      <div class="video-cards-grid">
+        <div class="video-card filmstrip-card">
+          <div class="yt-thumb">
+            <div class="yt-thumb-inner">
+              <div class="yt-label">#ABNMAINYUK – Episode 1: Tebak Lagu 🎵</div>
+              <a href="https://www.youtube.com/@AtmaJayaBroadcastingNetwork" target="_blank" class="yt-play-btn" aria-label="Tonton di YouTube">
+                <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+              </a>
+            </div>
+            <div class="yt-heart">❤️</div>
+          </div>
+          <p class="card-label">Episode 1 — #ABNMAINYUK: Tebak Lagu</p>
+        </div>
+        <div class="video-card filmstrip-card">
+          <div class="yt-thumb">
+            <div class="yt-thumb-inner blue-thumb">
+              <div class="yt-label">#ABNEWS – Tali Kasih BEM FISIP UAJY</div>
+              <a href="https://www.youtube.com/@AtmaJayaBroadcastingNetwork" target="_blank" class="yt-play-btn" aria-label="Tonton di YouTube">
+                <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+              </a>
+            </div>
+            <div class="yt-heart">❤️</div>
+          </div>
+          <p class="card-label">ABN News — Tali Kasih BEM FISIP UAJY</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Daily Vlog -->
+    <div class="project-block">
+      <div class="filmstrip-header">
+        <div class="filmstrip-holes"></div>
+        <h3 class="project-title daily-vlog-title">DAILY VLOG</h3>
+        <div class="filmstrip-holes"></div>
+      </div>
+      <div class="vlog-grid">
+        <div class="vlog-card">
+          <div class="vlog-thumb green-thumb">
+            <div class="vlog-label">Taruna Bakti<br/><em>goes to Cirebon</em></div>
+            <a href="#" class="yt-play-btn sm-play" aria-label="Play vlog 1">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </a>
+          </div>
+          <p class="vlog-num">vlog 1</p>
+        </div>
+        <div class="vlog-card">
+          <div class="vlog-thumb dark-thumb">
+            <div class="vlog-label">Candles Goes<br/><em>Camping</em></div>
+            <a href="#" class="yt-play-btn sm-play" aria-label="Play vlog 2">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </a>
+          </div>
+          <p class="vlog-num">vlog 2</p>
+        </div>
+        <div class="vlog-card">
+          <div class="vlog-thumb sport-thumb">
+            <div class="vlog-label">Walikota<br/><em>Cup 2023</em></div>
+            <a href="#" class="yt-play-btn sm-play" aria-label="Play vlog 3">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </a>
+          </div>
+          <p class="vlog-num">vlog 3</p>
+        </div>
+        <div class="vlog-card">
+          <div class="vlog-thumb zombie-thumb">
+            <div class="vlog-label">Zombie<br/><em>Zone</em></div>
+            <a href="#" class="yt-play-btn sm-play" aria-label="Play vlog 4">
+              <svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </a>
+          </div>
+          <p class="vlog-num">vlog 4</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content Video Project -->
+    <div class="project-block">
+      <div class="filmstrip-header">
+        <div class="filmstrip-holes"></div>
+        <h3 class="project-title script-title">Content Video Project ✏️</h3>
+        <div class="filmstrip-holes"></div>
+      </div>
+      <div class="tiktok-grid">
+        <!-- Row 1 (4 cards) -->
+        <div class="tiktok-card" data-label="Senyum kalo ada yang kamu suka di panitia AB CUP XIV 💕">
+          <div class="tiktok-inner tc1">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">AB CUP XIV</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="POV: Peregangan Sebelum AB CUP XIV 😍">
+          <div class="tiktok-inner tc2">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">AB CUP XIV</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Tipe-Tipe Peserta AB CUP XIV 🐱">
+          <div class="tiktok-inner tc3">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">AB CUP XIV</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Open Batch 2 Recruitment ABN 2025/2026 — atau tidak?">
+          <div class="tiktok-inner tc4">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">ABN Recruitment</div>
+            </div>
+          </div>
+        </div>
+        <!-- Row 2 (4 cards) -->
+        <div class="tiktok-card" data-label="Call Me Tiramisu — amisu & yap ☕">
+          <div class="tiktok-inner tc5">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">Daily Content</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Dance content with friends 🕺">
+          <div class="tiktok-inner tc6">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">Daily Content</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Photoshoot Recap @abn_produktif 📸">
+          <div class="tiktok-inner tc7">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">ABN Content</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Deep conversation moments 💬">
+          <div class="tiktok-inner tc8">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">Campus Life</div>
+            </div>
+          </div>
+        </div>
+        <!-- Row 3 (4 cards) -->
+        <div class="tiktok-card" data-label="Tanya-Tanya Mahasiswa — THIS or THAT?">
+          <div class="tiktok-inner tc9">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">ABN Content</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Gathering & fun activities 🎉">
+          <div class="tiktok-inner tc10">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">Gathering</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="HA — campus funny moments 😂">
+          <div class="tiktok-inner tc11">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">Campus Life</div>
+            </div>
+          </div>
+        </div>
+        <div class="tiktok-card" data-label="Dan kau datang... @comminfest 😻">
+          <div class="tiktok-inner tc12">
+            <div class="tiktok-overlay">
+              <div class="tiktok-tag">FISIP UAJY</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DESIGN ========== -->
+  <section id="design" class="section design-section">
+    <!-- Section Cover -->
+    <div class="folder-cover blue-folder">
+      <div class="folder-tab"></div>
+      <div class="folder-body">
+        <h2 class="folder-title">
+          <span class="fb fb1">P</span><span class="fb fb2">O</span><span class="fb fb3">R</span><span class="fb fb4">T</span><span class="fb fb5">O</span><br/>
+          <span class="fb fb6">F</span><span class="fb fb7">O</span><span class="fb fb8">L</span><span class="fb fb9">I</span><span class="fb fb10">O</span>
+        </h2>
+      </div>
+      <p class="folder-sub">File Of Design</p>
+      <div class="folder-deco">💡 🖥️</div>
+    </div>
+
+    <!-- Poster Section -->
+    <div class="design-block">
+      <h3 class="design-block-title">Poster Design</h3>
+      <div class="poster-grid">
+        <div class="poster-card">
+          <div class="poster-thumb poster-or">
+            <div class="poster-overlay">
+              <div class="poster-badge">Open Recruitment</div>
+            </div>
+          </div>
+          <div class="poster-info">
+            <p class="poster-name">Poster Open Recruitment ABN 2025</p>
+            <p class="poster-desc">Fantasy-themed design · Dark blue · ABN</p>
+          </div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-thumb poster-ws">
+            <div class="poster-overlay">
+              <div class="poster-badge">Workshop</div>
+            </div>
+          </div>
+          <div class="poster-info">
+            <p class="poster-name">Poster Workshop ABN 2025 — Edit to Impress</p>
+            <p class="poster-desc">Professional design · Blue gradient · ABN</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feeds Section -->
+    <div class="design-block">
+      <h3 class="design-block-title">Design Feeds Kepengurusan ABN 2024/2025</h3>
+      <div class="feeds-marquee-wrapper">
+        <div class="feeds-strip">
+          <div class="feed-item fi1"><div class="feed-name">INTAN DESWITA</div><div class="feed-role">HUMAS as a Reporter</div></div>
+          <div class="feed-item fi2"><div class="feed-name">MARIO BRAVE</div><div class="feed-role">Graphic as an Editor</div></div>
+          <div class="feed-item fi3"><div class="feed-name">MIRACLE SYALOMITHA</div><div class="feed-role">Koor Content Writer as News Anchor</div></div>
+          <div class="feed-item fi1"><div class="feed-name">INTAN DESWITA</div><div class="feed-role">HUMAS as a Reporter</div></div>
+          <div class="feed-item fi2"><div class="feed-name">MARIO BRAVE</div><div class="feed-role">Graphic as an Editor</div></div>
+          <div class="feed-item fi3"><div class="feed-name">MIRACLE SYALOMITHA</div><div class="feed-role">Koor Content Writer as News Anchor</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sertifikat Section -->
+    <div class="design-block">
+      <h3 class="design-block-title">Design Sertifikat</h3>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-thumb cert-abcup">
+            <div class="cert-deco">🏅</div>
+            <div class="cert-title-inner">SERTIFIKAT<br/><em>Penghargaan</em></div>
+            <div class="cert-sub-inner">JUARA 1 TUNGGAL<br/>EVENT AB-CUP XIV 2026</div>
+          </div>
+          <p class="cert-label">Design Sertifikat — Event AB-Cup 2026</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-thumb cert-workshop">
+            <div class="cert-deco">🏆</div>
+            <div class="cert-title-inner">EDIT TO IMPRESS<br/><em>Broadcast With Confidence</em></div>
+            <div class="cert-sub-inner">Felisha Christy Tjendrawan<br/>Anggota Divisi PDD</div>
+          </div>
+          <p class="cert-label">Design Sertifikat — Workshop ABN 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-bg-text" aria-hidden="true">Let's work together</div>
+
+    <div class="contact-content">
+      <div class="contact-headline">
+        <h2 class="contact-big pink-stroke">Let's</h2>
+        <h2 class="contact-big blue-stroke">work</h2>
+        <h2 class="contact-big pink-stroke">together</h2>
+      </div>
+
+      <div class="contact-card">
+        <p class="thankyou-text">Thankyou</p>
+        <div class="contact-items">
+          <a href="tel:087820234590" class="contact-item">
+            <span class="ci-icon">📞</span>
+            <span class="ci-text">087820234590</span>
+          </a>
+          <a href="mailto:felishachristy9@gmail.com" class="contact-item">
+            <span class="ci-icon">✉️</span>
+            <span class="ci-text">felishachristy9@gmail.com</span>
+          </a>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-pill">Instagram</a>
+          <a href="https://www.youtube.com/@AtmaJayaBroadcastingNetwork" target="_blank" class="social-pill yt">YouTube ABN</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <p>© 2025 Felisha Christy Tjendrawan · Creative Portfolio · Ilmu Komunikasi UAJY 2024</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
